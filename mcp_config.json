@@ -1,0 +1,10 @@
+{
+  "name": "youtube_music",
+  "description": "Search and play Vietnamese music via YouTube",
+  "type": "http",
+  "method": "POST",
+  "url": "https://<YOUR_RENDER_DOMAIN>/play",
+  "input": {
+    "song": "string"
+  }
+}
